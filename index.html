@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sanika Mangrulkar Portfolio</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI';scroll-behavior:smooth;}
+body{display:flex;background:#f5f7fa;}
+
+/* SIDEBAR */
+.sidebar{
+  width:260px;height:100vh;background:#0f172a;color:white;
+  position:fixed;padding:20px;
+}
+.sidebar img{
+  width:120px;height:120px;border-radius:50%;
+  display:block;margin:auto;border:3px solid #38bdf8;
+}
+.sidebar h2{text-align:center;margin:10px 0;}
+.sidebar p{text-align:center;font-size:14px;color:#94a3b8;}
+.sidebar a{
+  display:block;margin:12px 0;text-decoration:none;
+  color:white;padding:8px;border-radius:5px;
+}
+.sidebar a:hover{background:#38bdf8;color:black;}
+
+/* MAIN */
+.main{margin-left:260px;width:100%;}
+
+/* HERO */
+.hero{
+  height:100vh;
+  background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+  url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f');
+  background-size:cover;
+  display:flex;justify-content:center;align-items:center;
+  color:white;text-align:center;
+}
+.hero h1{font-size:55px;letter-spacing:2px;}
+.hero p{margin-top:10px;}
+
+/* SECTION */
+section{padding:60px;}
+h2{margin-bottom:20px;color:#0f172a;}
+
+/* CARD */
+.card{
+  background:white;padding:20px;border-radius:10px;
+  margin-bottom:20px;box-shadow:0 0 10px rgba(0,0,0,0.1);
+  transition:0.3s;
+}
+.card:hover{transform:translateY(-5px);}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+/* TIMELINE */
+.timeline{border-left:3px solid #38bdf8;padding-left:20px;}
+.item{margin-bottom:20px;}
+
+/* LIST */
+ul{margin-left:20px;margin-top:10px;}
+
+/* BUTTON */
+.btn{
+  display:inline-block;margin-top:10px;
+  padding:8px 15px;background:#38bdf8;
+  color:black;text-decoration:none;border-radius:5px;
+}
+
+/* FADE */
+.fade{
+  opacity:0;
+  transform:translateY(30px);
+  transition:1s;
+}
+.fade.show{
+  opacity:1;
+  transform:translateY(0);
+}
+</style>
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+  <img src="photo.jpg">
+  <h2>Sanika Mangrulkar</h2>
+  <p>Chemical Engineer</p>
+
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#interests">Interests</a>
+  <a href="#qualification">Qualification</a>
+  <a href="#projects">Projects</a>
+  <a href="#certificates">Certificates</a>
+  <a href="#achievements">Achievements</a>
+  <a href="#strengths">Strengths</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<div class="main">
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div>
+    <h1>Sanika Mangrulkar</h1>
+    <p>Aspiring Chemical Engineer | Innovator</p>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="fade">
+  <h2>About</h2>
+  <div class="card">
+    <p>
+      I am an ambitious and driven Chemical Engineering student currently pursuing my B.Tech, 
+      with a strong passion for applying scientific principles to solve real-world challenges.
+    </p>
+
+    <br>
+
+    <p>
+      I am continuously improving my technical and problem-solving skills and aim to build solutions 
+      that create a positive impact on society and the environment.
+    </p>
+
+    <br>
+
+    <h3>Career Objective</h3>
+    <p>
+      To secure an internship opportunity in the field of Chemical Engineering 
+      where I can apply my knowledge, enhance my skills, and contribute to 
+      innovative and sustainable solutions.
+    </p>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="fade">
+  <h2>Skills</h2>
+
+  <div class="card">
+    <h3>Technical Skills</h3>
+    <ul>
+      <li>C Programming</li>
+      <li>Python (Basics)</li>
+      <li>HTML</li>
+      <li>CSS</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Software & Tools</h3>
+    <ul>
+      <li>MS Excel</li>
+      <li>MS Word</li>
+      <li>PowerPoint</li>
+      <li>Canva</li>
+      <li>AutoCAD</li>
+      <li>Fusion 360</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>Core Competencies</h3>
+    <ul>
+      <li>Problem Solving</li>
+      <li>Logical Thinking</li>
+      <li>Communication</li>
+      <li>Teamwork</li>
+    </ul>
+  </div>
+</section>
+
+<!-- INTERESTS -->
+<section id="interests" class="fade">
+  <h2>Internship Interests</h2>
+  <div class="card">
+    <ul>
+      <li>Process Engineering</li>
+      <li>Environmental Engineering</li>
+      <li>Chemical Plant Design</li>
+      <li>Quality Control</li>
+    </ul>
+  </div>
+</section>
+
+<!-- QUALIFICATION -->
+<section id="qualification" class="fade">
+  <h2>Qualification</h2>
+  <div class="card timeline">
+    <div class="item">
+      <h3>B.Tech Chemical Engineering</h3>
+      <p>MIT Academy of Engineering</p>
+      <p>2025–2029 | CGPA: 7.90</p>
+    </div>
+
+    <div class="item">
+      <h3>12th</h3>
+      <p>65.67%</p>
+    </div>
+
+    <div class="item">
+      <h3>10th</h3>
+      <p>86%</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="fade">
+  <h2>Projects</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Smart Chemical Waste Segregator</h3>
+      <p>
+        Developed a system to classify and segregate chemical waste 
+        to improve safety and environmental sustainability.
+      </p>
+      <p><b>Technologies:</b> HTML, CSS</p>
+      <a href="https://sanikamangrulkar.github.io/smart_chemical_waste_segregator" target="_blank" class="btn">View Project</a>
+    </div>
+
+    <div class="card">
+      <h3>Basic Programming</h3>
+      <p>C programming practice and logic building exercises.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATES -->
+<section id="certificates" class="fade">
+  <h2>Certificates</h2>
+
+  <div class="grid">
+    <div class="card">
+      <h3>NASSCOM Certification</h3>
+      <p>Completed skill-based training in digital technologies.</p>
+      <a href="cert1.pdf" target="_blank" class="btn">View</a>
+    </div>
+
+    <div class="card">
+      <h3>Cisco Certification</h3>
+      <p>Networking and IT fundamentals training.</p>
+      <a href="cert2.pdf" target="_blank" class="btn">View</a>
+    </div>
+
+    <div class="card">
+      <h3>IBM Certification</h3>
+      <p>Introduction to emerging technologies and innovation.</p>
+      <a href="cert3.pdf" target="_blank" class="btn">View</a>
+    </div>
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements" class="fade">
+  <h2>Achievements</h2>
+  <div class="grid">
+    <div class="card">Certifications from NASSCOM, Cisco, IBM</div>
+    <div class="card">86% in 10th | CGPA 7.90</div>
+  </div>
+</section>
+
+<!-- STRENGTHS -->
+<section id="strengths" class="fade">
+  <h2>Strengths</h2>
+  <div class="grid">
+    <div class="card">Quick Learner</div>
+    <div class="card">Adaptability</div>
+    <div class="card">Time Management</div>
+    <div class="card">Positive Attitude</div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="fade">
+  <h2>Contact</h2>
+  <div class="card">
+    <p>Email: sanikamangrulkar@gmail.com</p>
+    <p>Phone: 7066998884</p>
+    <p>Wardha, Maharashtra</p>
+
+    <br>
+
+    <a href="resume.pdf" download class="btn">Download Resume</a><br><br>
+
+    <a href="https://www.linkedin.com/in/sanika-mangrulkar-b3252428a" target="_blank" class="btn">LinkedIn</a>
+
+    <br><br>
+
+    <a href="https://github.com/sanikamangrulkar" target="_blank" class="btn">GitHub</a>
+  </div>
+</section>
+
+</div>
+
+<script>
+const faders=document.querySelectorAll('.fade');
+window.addEventListener('scroll',()=>{
+  faders.forEach(el=>{
+    const top=el.getBoundingClientRect().top;
+    if(top<window.innerHeight-100){
+      el.classList.add('show');
+    }
+  });
+});
+</script>
+
+</body>
+</html>
